@@ -1,0 +1,21 @@
+{
+  "token": "YOUR_DISCORD_USER_TOKEN_HERE",
+  "status": "online",
+  "activity": {
+    "type": 0,
+    "name": "something cool",
+    "details": "having fun",
+    "state": "vibing",
+    "application_id": "",
+    "large_image": "",
+    "large_text": "",
+    "small_image": "",
+    "small_text": "",
+    "timestamp_start": true,
+    "stream_url": "",
+    "button1_label": "",
+    "button1_url": "",
+    "button2_label": "",
+    "button2_url": ""
+  }
+}

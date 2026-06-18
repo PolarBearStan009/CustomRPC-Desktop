@@ -1,0 +1,12 @@
+[Unit]
+Description=CustomRPC Desktop
+After=network.target graphical-session.target
+
+[Service]
+ExecStart=RPC_PY_PATH
+Restart=always
+RestartSec=5
+Environment=DISPLAY=:0
+
+[Install]
+WantedBy=default.target
